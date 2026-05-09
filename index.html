@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mystery Doors — Deluxe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&family=Orbitron:wght@600;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🚪</span>
+      <h1>Mystery Doors</h1>
+      <span class="badge">Deluxe</span>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">מטבעות</span>
+        <span class="stat-value" id="coins">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">שלב</span>
+        <span class="stat-value" id="level">1</span>
+      </div>
+      <div class="stat best">
+        <span class="stat-label">שיא</span>
+        <span class="stat-value" id="best">0</span>
+      </div>
+      <button class="icon-btn" id="muteBtn" title="השתק">🔊</button>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="foot">
+    <span>נבנה עם ❤️ — בהשראת mystery-window</span>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
